@@ -10,6 +10,7 @@ The package has no runtime dependencies. Secrets, codes, the QR code and the PNG
 [n8n](https://n8n.io/) is a [fair-code licensed](https://docs.n8n.io/reference/license/) workflow automation platform.
 
 [Installation](#installation)  
+[Credentials](#credentials)  
 [Nodes](#nodes)  
 [Usage](#usage)  
 [Test workflow](#test-workflow)  
@@ -21,6 +22,10 @@ The package has no runtime dependencies. Secrets, codes, the QR code and the PNG
 ## Installation
 
 Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and install `n8n-nodes-totp-2fa`.
+
+## Credentials
+
+The nodes need no credentials and no authentication. They call no external service: secrets, codes and QR codes are computed inside n8n. The secret of a user is passed in as a node parameter, usually by an expression that reads it from your own database.
 
 ## Nodes
 

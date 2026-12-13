@@ -76,6 +76,7 @@ export class TotpSetup implements INodeType {
 				name: 'generateQrCode',
 				type: 'boolean',
 				default: true,
+				required: true,
 				description:
 					'Whether to render the otpauth URI as a QR code that the user scans with an authenticator app',
 			},
@@ -88,6 +89,7 @@ export class TotpSetup implements INodeType {
 					{ name: 'SVG', value: 'svg' },
 				],
 				default: 'png',
+				required: true,
 				displayOptions: { show: { generateQrCode: [true] } },
 			},
 			{
@@ -112,6 +114,7 @@ export class TotpSetup implements INodeType {
 					},
 				],
 				default: 'both',
+				required: true,
 				displayOptions: { show: { generateQrCode: [true] } },
 			},
 			{
