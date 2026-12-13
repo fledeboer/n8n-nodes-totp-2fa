@@ -1,0 +1,14 @@
+{
+	"node": "n8n-nodes-totp-2fa.totpSetup",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Utility"],
+	"alias": ["2FA", "MFA", "OTP", "Authenticator", "Two-Factor", "QR Code", "otpauth"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/fledeboer/n8n-nodes-totp-2fa?tab=readme-ov-file"
+			}
+		]
+	}
+}
